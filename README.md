@@ -8,7 +8,7 @@
 
 ### 🎓 About Me
 
-- 🎓 **Education: BCA Graduate from Mangalore University
+- 🎓 **Education:** BCA Graduate from Mangalore University
 - 💡 **Focus:** Open-Source Contribution, Data Engineering, & AI Systems Development
 - 🛠️ **Currently Building:** Hands-on projects with Python, Data Science workflows, and Cloud Tools
 - 🌱 **Learning:** Expanding expertise in AI Agent Workflows and Large Language Models
